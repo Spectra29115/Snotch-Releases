@@ -1,0 +1,61 @@
+{
+  "source": "code archive: snotch-main.zip",
+  "capabilities": [
+    {
+      "capability": "source application",
+      "source": "Windows 11 Tauri desktop app",
+      "outcome": "The single-page landing site is implemented and preview-tested; this task does not port Windows-native runtime features into a website.",
+      "status": "verified",
+      "next_action": "None; the original app remains a Windows desktop product."
+    },
+    {
+      "capability": "database schema",
+      "source": "No application database detected",
+      "outcome": "Not applicable to this static marketing site.",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "records and user identities",
+      "source": "No database or user export detected",
+      "outcome": "Not applicable; no account or record migration is part of the website.",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "authentication and authorization",
+      "source": "No website authentication or roles detected",
+      "outcome": "Not applicable to the public information site.",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "uploaded assets",
+      "source": "Authentic Snotch interface captures and source project branding",
+      "outcome": "Clean source-app captures and the original mark are in use; sensitive-looking Vault entries and AI usage figures are excluded.",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "external providers, endpoints, callbacks, webhooks, schedules, and secrets",
+      "source": "Desktop-only integrations; none required by the informational website",
+      "outcome": "No provider connections or private credentials will be moved into the website.",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "repository and release links",
+      "source": "Repository and v1.0.0 release URLs supplied by the project owner",
+      "outcome": "Website source and release actions point to the confirmed Snotch GitHub repository and v1.0.0 release.",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "verification",
+      "source": "Landing page preview",
+      "outcome": "Desktop and mobile layouts, navigation, theme persistence, image loading, metadata, missing-link states, and the home-route test passed.",
+      "status": "verified",
+      "next_action": "None."
+    }
+  ]
+}
