@@ -36,11 +36,11 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-import mixerAsset from "@/assets/snotch-volume-mixer.webp.asset.json";
-import overviewAsset from "@/assets/snotch-overview.webp.asset.json";
-import nowPlayingAsset from "@/assets/snotch-now-playing.webp.asset.json";
-import settingsDisplayAsset from "@/assets/snotch-settings-display.webp.asset.json";
-import settingsToolsAsset from "@/assets/snotch-settings-tools.webp.asset.json";
+import mixerAsset from "@/assets/snotch-volume-mixer.webp";
+import overviewAsset from "@/assets/snotch-overview.webp";
+import nowPlayingAsset from "@/assets/snotch-now-playing.webp";
+import settingsDisplayAsset from "@/assets/snotch-settings-display.webp";
+import settingsToolsAsset from "@/assets/snotch-settings-tools.webp";
 import { siteConfig } from "@/config/site";
 
 const navigation = [
@@ -337,7 +337,7 @@ function Hero({ onGetSnotch }: { onGetSnotch: () => void }) {
         <figure className="mt-4 w-full max-w-[650px]">
           <div className="overflow-hidden rounded-lg border border-border bg-card product-shadow">
             <img
-              src={overviewAsset.url}
+              src={overviewAsset}
               alt="Snotch overview interface with clock, weather, media, focus control, and volume slider"
               width={1040}
               height={504}
@@ -408,7 +408,7 @@ function DesktopExperience() {
             </ul>
           </div>
           <Screenshot
-            asset={nowPlayingAsset.url}
+            asset={nowPlayingAsset}
             alt="Snotch Now Playing view showing album art, playback progress, transport controls, and the tool dock"
             width={1040}
             height={504}
@@ -418,7 +418,7 @@ function DesktopExperience() {
 
         <div className="mt-14 grid items-center gap-8 border-t border-border pt-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <Screenshot
-            asset={mixerAsset.url}
+            asset={mixerAsset}
             alt="Snotch Now Playing screen expanded to show per-application audio volume controls"
             width={780}
             height={625}
@@ -507,14 +507,14 @@ function PrivacySection() {
 
           <div className="grid gap-5 sm:grid-cols-2 lg:pt-3">
             <Screenshot
-              asset={settingsToolsAsset.url}
+              asset={settingsToolsAsset}
               alt="Snotch settings showing enabled tools and Windows Hello vault settings, without vault entries"
               width={1320}
               height={916}
               caption="Tools and Vault settings · no account entries shown"
             />
             <Screenshot
-              asset={settingsDisplayAsset.url}
+              asset={settingsDisplayAsset}
               alt="Snotch display settings showing visibility, focus, gaming, and recording indicator options"
               width={1320}
               height={916}
@@ -748,7 +748,7 @@ function PaywallDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (o
           <div className="border-b border-border bg-surface-soft p-5 md:border-b-0 md:border-r md:p-7">
             <div className="overflow-hidden rounded-md border border-border bg-card">
               <img
-                src={overviewAsset.url}
+                src={overviewAsset}
                 alt="Snotch desktop overlay showing its clock, weather, media, focus, and volume controls"
                 width={1040}
                 height={504}
